@@ -2,5 +2,5 @@ We're storing a decent chunk of our data in game through the form of ScriptableO
 
 Pages:
 
-[Character Stats](https://github.com/RaineSage/Project_Astramarisa/wiki/Character-Stats)
-[Combat Actions](https://github.com/RaineSage/Project_Astramarisa/wiki/Combat-Actions)
+* [Character Stats](https://github.com/RaineSage/Project_Astramarisa/wiki/Character-Stats)
+* [Combat Actions](https://github.com/RaineSage/Project_Astramarisa/wiki/Combat-Actions)
